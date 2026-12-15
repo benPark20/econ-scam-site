@@ -6,76 +6,79 @@
 <meta name="description" content="A vampire-gothic parody pyramid scheme website for an educational scam-awareness demonstration.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--night:#09060d;--blood:#7f1022;--blood-bright:#bd2742;--silver:#d8d2c8;--mist:#aaa3b2;--coal:#16101d;--gold:#aa8a45;--glow:#efdae5;--safe:#b8d7c2}
+:root{--night:#09060d;--blood:#7f1022;--blood-bright:#bd2742;--silver:#ddd6d7;--mist:#aaa3b2;--coal:#16101d;--gold:#b99a54;--panel:#211624;--safe:#b8d7c2}
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;color:var(--silver);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.55;background:var(--night);background-image:radial-gradient(circle at 20% 10%,rgba(127,16,34,.28),transparent 30%),radial-gradient(circle at 80% 30%,rgba(99,70,126,.18),transparent 35%),linear-gradient(180deg,#09060d 0%,#130a18 55%,#070508 100%);min-height:100vh}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M0 30h60M30 0v60' stroke='%23d8d2c8' stroke-width='.5'/%3E%3C/svg%3E")}
-a{color:#e7bcc7}
-a:hover,a:focus-visible{color:#fff;text-shadow:0 0 12px var(--blood-bright)}
-.wrap{width:min(920px,calc(100% - 24px));margin:0 auto;padding:12px}
-.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 12px;border-top:1px solid var(--blood);border-bottom:1px solid var(--blood);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mist)}
-.topbar a{text-decoration:none}
-.warning{margin:16px 0;padding:10px 14px;border:1px solid var(--gold);background:#21181a;color:#e4d7b4;text-align:center;font-size:14px;letter-spacing:.08em}
-.hero{position:relative;overflow:hidden;padding:68px 24px 52px;text-align:center;border:1px solid #422331;border-top:0;background:linear-gradient(180deg,rgba(18,10,24,.05),rgba(6,4,8,.86)),radial-gradient(circle at 50% 45%,rgba(127,16,34,.35),transparent 45%)}
-.hero::before,.hero::after{content:"";position:absolute;bottom:-2px;width:34%;height:88%;border:2px solid #30263a;border-bottom:0;background:linear-gradient(90deg,#100b15,#1c1422,#100b15);clip-path:polygon(0 100%,0 40%,18% 40%,18% 22%,32% 22%,32% 9%,47% 9%,47% 22%,62% 22%,62% 40%,82% 40%,82% 20%,100% 20%,100% 100%)}
-.hero::before{left:-4%}.hero::after{right:-4%;transform:scaleX(-1)}
-.hero>*{position:relative;z-index:1}
-.bat{font-size:34px;letter-spacing:.4em;color:var(--blood-bright);filter:drop-shadow(0 0 8px #8e1831)}
-.eyebrow{margin:12px 0 6px;color:var(--gold);font-size:14px;letter-spacing:.28em;text-transform:uppercase}
-h1,h2,h3{font-weight:normal;letter-spacing:.05em}
-h1{max-width:780px;margin:8px auto 12px;font-size:clamp(38px,8vw,74px);line-height:.97;text-transform:uppercase;text-shadow:0 3px 0 #32121d,0 0 24px #6e1025}
-h1 span{display:block;color:var(--blood-bright);font-size:.53em;letter-spacing:.22em;margin-top:12px}
-.tagline{max-width:630px;margin:0 auto;color:#c9c2c7;font-style:italic;font-size:21px}
-.cta-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
-.button{display:inline-block;padding:11px 22px;border:1px solid var(--blood-bright);background:linear-gradient(#91172e,#4a0a18);color:#fff;text-decoration:none;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 5px 0 #26050d,0 0 18px rgba(189,39,66,.25)}
-.button:hover,.button:focus-visible{background:linear-gradient(#bc2944,#681122);color:#fff}
-.button.secondary{background:#18111d;border-color:#65536d;box-shadow:0 5px 0 #09070c}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0}
-.card,.section{border:1px solid #39272f;background:linear-gradient(145deg,rgba(31,20,36,.97),rgba(11,8,14,.97));box-shadow:0 12px 30px rgba(0,0,0,.35)}
-.card{padding:20px;text-align:center}
-.card .sigil{display:block;font-size:36px;color:var(--blood-bright)}
-.card h2{font-size:22px;text-transform:uppercase;margin:8px 0}
-.card p{margin:0;color:#bdb4bd;font-size:16px}
-.section{margin:24px 0;padding:24px}
-.section h2{margin-top:0;color:#eadde1;font-size:32px;text-align:center;text-transform:uppercase}
-.section h2::after{content:"";display:block;width:110px;height:1px;margin:10px auto;background:linear-gradient(90deg,transparent,var(--blood-bright),transparent)}
-.offer{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
-.offer strong{color:#f0cad4}
-.bonus{padding:18px;border:1px solid var(--gold);background:#17121a;text-align:center}
-.bonus .amount{display:block;color:var(--gold);font-size:54px;line-height:1;text-shadow:0 0 16px rgba(170,138,69,.35)}
-.bonus small{color:#bbb1b7}
-.proof{display:grid;gap:10px}
-.proof div{padding:12px 14px;border-left:3px solid var(--blood-bright);background:#100b13}
-.proof strong{color:#f1c2cd}
-.quote{font-size:21px;font-style:italic;text-align:center;color:#ded4d8}
-.quote cite{display:block;margin-top:8px;color:#908891;font-size:14px;font-style:normal}
-.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-label{display:block;margin-bottom:5px;color:#d7ccd1;font-size:15px}
-input,select,textarea{width:100%;padding:10px;border:1px solid #55404c;background:#09070b;color:#f2e8ec;font:16px Georgia,"Times New Roman",serif}
+body{margin:0;color:var(--silver);font-family:"Trebuchet MS",Verdana,Tahoma,sans-serif;font-size:17px;line-height:1.55;background-color:var(--night);background-image:radial-gradient(#4d2637 1px,transparent 1.5px),radial-gradient(#4d2637 1px,transparent 1.5px);background-size:14px 14px;background-position:0 0,7px 7px;min-height:100vh}
+a{color:#ff99b2}
+a:hover,a:focus-visible{color:#fff}
+.wrap{max-width:820px;margin:0 auto;padding:8px;border-left:6px double var(--gold);border-right:6px double var(--gold);background:var(--night)}
+.topbar,.footer{padding:8px;text-align:center;font-size:13px;color:var(--mist)}
+.topbar a,.footer a{font-weight:bold}
+.mq{background:var(--blood);color:#ffe3eb;font-weight:bold;padding:4px;border:2px outset var(--gold);overflow:hidden;white-space:nowrap}
+.mq span{display:inline-block;padding-left:100%;animation:m 17s linear infinite}
+@keyframes m{to{transform:translateX(-100%)}}
+.warning{margin:12px 0;padding:8px;border:2px dashed var(--gold);background:#271b20;color:#eadcb7;text-align:center;font-size:13px}
+.hero{position:relative;overflow:hidden;padding:34px 18px 28px;text-align:center;border:4px ridge var(--gold);background:radial-gradient(circle at 50% 35%,#531328 0,#211624 34%,#0c0810 75%)}
+.bat{font-size:32px;letter-spacing:.35em;color:var(--blood-bright);text-shadow:2px 2px #000}
+.eyebrow{margin:8px 0 4px;color:var(--gold);font-size:14px;letter-spacing:.18em;text-transform:uppercase}
+h1,h2,h3,.button,.submit{font-family:Georgia,"Times New Roman",serif}
+h1{margin:8px 0 12px;color:#fff;font-size:clamp(34px,8vw,58px);line-height:1;text-transform:uppercase;text-shadow:2px 2px 0 #4b0716,4px 4px 0 #000}
+h1 span{display:block;color:#ef7f99;font-size:.52em;letter-spacing:.12em;margin-top:12px}
+.tagline{max-width:630px;margin:0 auto;color:#d9cdd2;font-style:italic;font-size:20px}
+.nav{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:10px 0}
+.nav a{background:var(--panel);border:3px outset var(--gold);padding:3px 10px;font-weight:bold;text-decoration:none}
+.cta-row{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.button{display:inline-block;padding:8px 16px;border:4px outset var(--gold);background:linear-gradient(#c52c49,#701127);color:#fff;text-decoration:none;font-size:18px;font-weight:bold;text-transform:uppercase;box-shadow:4px 4px 0 #000}
+.button:active{border-style:inset}
+.button.secondary{background:linear-gradient(#4a354f,#211624)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.card,.section{border:4px ridge var(--gold);background:var(--panel)}
+.card{padding:14px;text-align:center}
+.card .sigil{display:block;font-size:34px;color:#f57d99}
+.card h2{font-size:21px;text-transform:uppercase;margin:6px 0;color:#f4c1cd;text-decoration:underline wavy var(--gold)}
+.card p{margin:0;color:#cbbfc4;font-size:15px}
+.section{margin:14px 0;padding:14px}
+.section h2{margin:3px 0 10px;color:#f4c1cd;font-size:30px;text-align:center;text-decoration:underline wavy var(--gold)}
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
+.offer strong{color:#ffadc0}
+.bonus{padding:15px;border:3px dashed var(--gold);background:#120d16;text-align:center}
+.bonus .amount{display:block;color:var(--gold);font-size:58px;line-height:1;font-weight:bold;text-shadow:2px 2px #000}
+.bonus small{color:#bcb1b6}
+.proof{display:grid;gap:8px}
+.proof div{padding:9px;border:2px inset #634451;background:#120d16}
+.proof strong{color:#ffadc0}
+.quote{font-size:20px;font-style:italic;text-align:center;color:#e2d6da}
+.quote cite{display:block;margin-top:7px;color:#9e9298;font-size:13px;font-style:normal}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;margin-bottom:4px;color:#ded1d6;font-size:15px;font-weight:bold}
+input,select,textarea{width:100%;padding:6px;border:3px inset var(--gold);background:#fff9f3;color:#24131a;font:15px "Trebuchet MS",Verdana,sans-serif}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--blood-bright);outline-offset:2px}
 .full{grid-column:1/-1}
-.checks{display:grid;gap:8px;margin:15px 0;font-size:14px;color:#bbb1b7}
-.checks label{display:flex;gap:8px;align-items:flex-start;margin:0}
-.checks input{width:auto;margin-top:4px}
-.submit{width:100%;padding:13px;border:1px solid var(--blood-bright);background:#731426;color:#fff;font:700 18px Georgia,"Times New Roman",serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
-.submit:hover,.submit:focus-visible{background:#9f1933}
-#success{display:none;text-align:center;padding:18px;border:1px solid var(--safe);background:#122219;color:#d5e9dc}
-.phone{font-size:clamp(24px,6vw,42px);letter-spacing:.08em;color:#fff;text-align:center;text-shadow:0 0 18px var(--blood-bright)}
-.footer{text-align:center;color:#756d78;font-size:13px;padding:26px 10px 34px}
-.footer a{color:#988e9b}
-@media(max-width:700px){.grid,.offer,.form-grid{grid-template-columns:1fr}.hero{padding:48px 16px 40px}.hero::before,.hero::after{width:45%;opacity:.55}.full{grid-column:auto}.topbar{align-items:flex-start;flex-direction:column}.cta-row{flex-direction:column}.button{text-align:center}}
-@media(prefers-reduced-motion:no-preference){.bat{animation:drift 3s ease-in-out infinite alternate}@keyframes drift{to{transform:translateY(-5px)}}}
+.checks{display:grid;gap:7px;margin:14px 0;font-size:13px;color:#cbbfc4}
+.checks label{display:flex;gap:7px;align-items:flex-start;margin:0;font-weight:normal}
+.checks input{width:auto;margin-top:3px}
+.submit{width:100%;padding:9px;border:4px outset var(--gold);background:linear-gradient(#d73555,#77162a);color:#fff;font-size:21px;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.submit:active{border-style:inset}
+#success{display:none;text-align:center;padding:16px;border:3px double var(--safe);background:#122219;color:#d5e9dc}
+.phone{font-size:clamp(24px,6vw,42px);letter-spacing:.08em;color:#fff;text-align:center;text-shadow:2px 2px var(--blood)}
+.footer{padding-bottom:30px}
+.badge{display:inline-block;border:2px outset #888;background:#ccc;color:#000;padding:2px 6px;font:11px Arial,sans-serif}
+.blink{animation:b 1s steps(2,start) infinite}@keyframes b{to{visibility:hidden}}
+@media(max-width:700px){.grid,.offer,.form-grid{grid-template-columns:1fr}.hero{padding:28px 12px 24px}.full{grid-column:auto}.topbar{flex-direction:column}.cta-row{flex-direction:column}.button{text-align:center}}
+@media(prefers-reduced-motion:reduce){.mq span,.blink{animation:none}}
 </style>
 </head>
 <body id="top">
 <div class="wrap">
 <div class="topbar">
 <a href="index.html">← Return to Pharaoh Phil's Empire</a>
-<span>Est. in the year of the bat · No daylight hours</span>
+<span>Est. in the year of the bat · No daylight hours · <span class="badge">100% NIGHTLY!</span></span>
 </div>
 
-<div class="warning">⚠ PARODY WEBSITE — This is a fictional scam demonstration. No blood, money, or personal information is collected.</div>
+<div class="mq"><span>🦇 WELCOME TO THE NIGHT SHIFT! 🦇 JOIN THE CASTLE TODAY! 🦇 DOUBLE YOUR BONUS! 🦇 NO SUNLIGHT REQUIRED! 🦇</span></div>
+
+<div class="warning">⚠ PARODY WEBSITE — This is a fictional scam demonstration. No blood, money, or personal information is collected. ⚠</div>
 
 <header class="hero">
 <div class="bat">🦇 · 🦇 · 🦇</div>
@@ -87,6 +90,10 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--blood-bright);ou
 <a class="button secondary" href="#how">See the “Opportunity”</a>
 </div>
 </header>
+
+<div class="nav">
+<a href="#how">The Opportunity</a><a href="#join">Join the Castle</a><a href="#testimonials">Testimonials</a><a href="#faq">Questions</a><a href="index.html">Pharaoh Phil</a>
+</div>
 
 <main>
 <section class="grid" aria-label="Castle benefits">
@@ -111,7 +118,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--blood-bright);ou
 <p style="text-align:center;font-size:13px;color:#8d858f">*The bonus is entirely fictional. So is the opportunity.</p>
 </section>
 
-<section class="section">
+<section class="section" id="testimonials">
 <h2>How To Receive Your Reward</h2>
 <div class="proof">
 <div><strong>Step One:</strong> Donate at least two liters of blood every other week for the blood drive we are affiliated with.</div>
@@ -121,7 +128,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--blood-bright);ou
 <p class="quote">“The castle claims it is affiliated with Blood for Red Stake. A quick check reveals that organization does not exist. That does not sound very reputable.”<cite>— Isabell, Scam Awareness Correspondent</cite></p>
 </section>
 
-<section class="section">
+<section class="section" id="faq">
 <h2>What Our “Subjects” Say</h2>
 <p class="quote">“I joined because the Count made me feel intelligent. Then I learned that flattering me was the first part of the pitch.”<cite>— A Very Alert Recruit</cite></p>
 <p class="quote">“The castle promised me eternal wealth. It delivered one suspicious phone number and a very large appetite.”<cite>— Former Night Shift Manager</cite></p>
