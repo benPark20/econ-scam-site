@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Count Chocula's Coffin &amp; Cremetorium Castle</title>
+<meta name="description" content="A vampire-gothic parody pyramid scheme website for an educational scam-awareness demonstration.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--night:#09060d;--blood:#7f1022;--blood-bright:#bd2742;--silver:#d8d2c8;--mist:#aaa3b2;--coal:#16101d;--gold:#aa8a45;--glow:#efdae5;--safe:#b8d7c2}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;color:var(--silver);font-family:Georgia,"Times New Roman",serif;font-size:18px;line-height:1.55;background:var(--night);background-image:radial-gradient(circle at 20% 10%,rgba(127,16,34,.28),transparent 30%),radial-gradient(circle at 80% 30%,rgba(99,70,126,.18),transparent 35%),linear-gradient(180deg,#09060d 0%,#130a18 55%,#070508 100%);min-height:100vh}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M0 30h60M30 0v60' stroke='%23d8d2c8' stroke-width='.5'/%3E%3C/svg%3E")}
+a{color:#e7bcc7}
+a:hover,a:focus-visible{color:#fff;text-shadow:0 0 12px var(--blood-bright)}
+.wrap{width:min(920px,calc(100% - 24px));margin:0 auto;padding:12px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 12px;border-top:1px solid var(--blood);border-bottom:1px solid var(--blood);font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--mist)}
+.topbar a{text-decoration:none}
+.warning{margin:16px 0;padding:10px 14px;border:1px solid var(--gold);background:#21181a;color:#e4d7b4;text-align:center;font-size:14px;letter-spacing:.08em}
+.hero{position:relative;overflow:hidden;padding:68px 24px 52px;text-align:center;border:1px solid #422331;border-top:0;background:linear-gradient(180deg,rgba(18,10,24,.05),rgba(6,4,8,.86)),radial-gradient(circle at 50% 45%,rgba(127,16,34,.35),transparent 45%)}
+.hero::before,.hero::after{content:"";position:absolute;bottom:-2px;width:34%;height:88%;border:2px solid #30263a;border-bottom:0;background:linear-gradient(90deg,#100b15,#1c1422,#100b15);clip-path:polygon(0 100%,0 40%,18% 40%,18% 22%,32% 22%,32% 9%,47% 9%,47% 22%,62% 22%,62% 40%,82% 40%,82% 20%,100% 20%,100% 100%)}
+.hero::before{left:-4%}.hero::after{right:-4%;transform:scaleX(-1)}
+.hero>*{position:relative;z-index:1}
+.bat{font-size:34px;letter-spacing:.4em;color:var(--blood-bright);filter:drop-shadow(0 0 8px #8e1831)}
+.eyebrow{margin:12px 0 6px;color:var(--gold);font-size:14px;letter-spacing:.28em;text-transform:uppercase}
+h1,h2,h3{font-weight:normal;letter-spacing:.05em}
+h1{max-width:780px;margin:8px auto 12px;font-size:clamp(38px,8vw,74px);line-height:.97;text-transform:uppercase;text-shadow:0 3px 0 #32121d,0 0 24px #6e1025}
+h1 span{display:block;color:var(--blood-bright);font-size:.53em;letter-spacing:.22em;margin-top:12px}
+.tagline{max-width:630px;margin:0 auto;color:#c9c2c7;font-style:italic;font-size:21px}
+.cta-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:26px}
+.button{display:inline-block;padding:11px 22px;border:1px solid var(--blood-bright);background:linear-gradient(#91172e,#4a0a18);color:#fff;text-decoration:none;font-weight:bold;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 5px 0 #26050d,0 0 18px rgba(189,39,66,.25)}
+.button:hover,.button:focus-visible{background:linear-gradient(#bc2944,#681122);color:#fff}
+.button.secondary{background:#18111d;border-color:#65536d;box-shadow:0 5px 0 #09070c}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0}
+.card,.section{border:1px solid #39272f;background:linear-gradient(145deg,rgba(31,20,36,.97),rgba(11,8,14,.97));box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.card{padding:20px;text-align:center}
+.card .sigil{display:block;font-size:36px;color:var(--blood-bright)}
+.card h2{font-size:22px;text-transform:uppercase;margin:8px 0}
+.card p{margin:0;color:#bdb4bd;font-size:16px}
+.section{margin:24px 0;padding:24px}
+.section h2{margin-top:0;color:#eadde1;font-size:32px;text-align:center;text-transform:uppercase}
+.section h2::after{content:"";display:block;width:110px;height:1px;margin:10px auto;background:linear-gradient(90deg,transparent,var(--blood-bright),transparent)}
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:center}
+.offer strong{color:#f0cad4}
+.bonus{padding:18px;border:1px solid var(--gold);background:#17121a;text-align:center}
+.bonus .amount{display:block;color:var(--gold);font-size:54px;line-height:1;text-shadow:0 0 16px rgba(170,138,69,.35)}
+.bonus small{color:#bbb1b7}
+.proof{display:grid;gap:10px}
+.proof div{padding:12px 14px;border-left:3px solid var(--blood-bright);background:#100b13}
+.proof strong{color:#f1c2cd}
+.quote{font-size:21px;font-style:italic;text-align:center;color:#ded4d8}
+.quote cite{display:block;margin-top:8px;color:#908891;font-size:14px;font-style:normal}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;margin-bottom:5px;color:#d7ccd1;font-size:15px}
+input,select,textarea{width:100%;padding:10px;border:1px solid #55404c;background:#09070b;color:#f2e8ec;font:16px Georgia,"Times New Roman",serif}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blood-bright);outline-offset:2px}
+.full{grid-column:1/-1}
+.checks{display:grid;gap:8px;margin:15px 0;font-size:14px;color:#bbb1b7}
+.checks label{display:flex;gap:8px;align-items:flex-start;margin:0}
+.checks input{width:auto;margin-top:4px}
+.submit{width:100%;padding:13px;border:1px solid var(--blood-bright);background:#731426;color:#fff;font:700 18px Georgia,"Times New Roman",serif;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+.submit:hover,.submit:focus-visible{background:#9f1933}
+#success{display:none;text-align:center;padding:18px;border:1px solid var(--safe);background:#122219;color:#d5e9dc}
+.phone{font-size:clamp(24px,6vw,42px);letter-spacing:.08em;color:#fff;text-align:center;text-shadow:0 0 18px var(--blood-bright)}
+.footer{text-align:center;color:#756d78;font-size:13px;padding:26px 10px 34px}
+.footer a{color:#988e9b}
+@media(max-width:700px){.grid,.offer,.form-grid{grid-template-columns:1fr}.hero{padding:48px 16px 40px}.hero::before,.hero::after{width:45%;opacity:.55}.full{grid-column:auto}.topbar{align-items:flex-start;flex-direction:column}.cta-row{flex-direction:column}.button{text-align:center}}
+@media(prefers-reduced-motion:no-preference){.bat{animation:drift 3s ease-in-out infinite alternate}@keyframes drift{to{transform:translateY(-5px)}}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<div class="topbar">
+<a href="index.html">← Return to Pharaoh Phil's Empire</a>
+<span>Est. in the year of the bat · No daylight hours</span>
+</div>
+
+<div class="warning">⚠ PARODY WEBSITE — This is a fictional scam demonstration. No blood, money, or personal information is collected.</div>
+
+<header class="hero">
+<div class="bat">🦇 · 🦇 · 🦇</div>
+<p class="eyebrow">An invitation from the crypt</p>
+<h1>Count Chocula’s <span>Coffin &amp; Cremetorium Castle</span></h1>
+<p class="tagline">“Pharaoh Phil has nothing on my coffin. Join the most exclusive night shift in all of Transylvania.”</p>
+<div class="cta-row">
+<a class="button" href="#join">Claim Your Sign-On Bonus</a>
+<a class="button secondary" href="#how">See the “Opportunity”</a>
+</div>
+</header>
+
+<main>
+<section class="grid" aria-label="Castle benefits">
+<article class="card"><span class="sigil">♜</span><h2>Castle Prestige</h2><p>Feel special. Feel clever. Feel chosen by the Count himself.</p></article>
+<article class="card"><span class="sigil">✦</span><h2>Double the Bonus</h2><p>Our sign-on reward doubles both of Pharaoh Phil’s suspicious offers.</p></article>
+<article class="card"><span class="sigil">☾</span><h2>Nightly Rewards</h2><p>Unlimited potential—provided you recruit more loyal subjects.</p></article>
+</section>
+
+<section class="section" id="how">
+<h2>The Eternal Opportunity</h2>
+<div class="offer">
+<div>
+<p>At Count Chocula’s Coffin &amp; Cremetorium Castle, <strong>you’re worth far more than $40</strong>. We know you’re too smart to fall for Pharaoh Phil’s obvious pyramid scheme.</p>
+<p>That is why we offer a sign-on bonus twice the size of both of his bonuses combined. All you need to do is join the castle, recruit a coven, and keep the ancient tradition moving upward.</p>
+</div>
+<div class="bonus">
+<span>YOUR SIGN-ON BONUS</span>
+<span class="amount">2×</span>
+<small>More than Phil’s offers combined*</small>
+</div>
+</div>
+<p style="text-align:center;font-size:13px;color:#8d858f">*The bonus is entirely fictional. So is the opportunity.</p>
+</section>
+
+<section class="section">
+<h2>How To Receive Your Reward</h2>
+<div class="proof">
+<div><strong>Step One:</strong> Donate at least two liters of blood every other week for the blood drive we are affiliated with.</div>
+<div><strong>Step Two:</strong> Recruit three new members to donate their blood, too.</div>
+<div><strong>Step Three:</strong> Wait for your payment from Blood for Red Stake.</div>
+</div>
+<p class="quote">“The castle claims it is affiliated with Blood for Red Stake. A quick check reveals that organization does not exist. That does not sound very reputable.”<cite>— Isabell, Scam Awareness Correspondent</cite></p>
+</section>
+
+<section class="section">
+<h2>What Our “Subjects” Say</h2>
+<p class="quote">“I joined because the Count made me feel intelligent. Then I learned that flattering me was the first part of the pitch.”<cite>— A Very Alert Recruit</cite></p>
+<p class="quote">“The castle promised me eternal wealth. It delivered one suspicious phone number and a very large appetite.”<cite>— Former Night Shift Manager</cite></p>
+</section>
+
+<section class="section" id="join">
+<h2>Join the Castle</h2>
+<p style="text-align:center">Complete the cryptic application below and a representative will <em>never</em> call you.</p>
+<form id="castle-form">
+<div class="form-grid">
+<div><label for="name">Mortal Name</label><input id="name" name="name" type="text" placeholder="e.g. Mina Harker"></div>
+<div><label for="email">Night-Mail Address</label><input id="email" name="email" type="email" placeholder="you@midnight.example"></div>
+<div><label for="coffin">Preferred Coffin Style</label><select id="coffin" name="coffin"><option>Velvet-lined oak</option><option>Gothic marble</option><option>Economy pine</option></select></div>
+<div><label for="recruits">Potential Recruits</label><select id="recruits" name="recruits"><option>1–3 curious friends</option><option>4–10 family members</option><option>An entire midnight coven</option></select></div>
+<div class="full"><label for="reason">Why are you worthy of eternal opportunity?</label><textarea id="reason" name="reason" rows="3" placeholder="I am clever, ambitious, and suspiciously easy to flatter…"></textarea></div>
+</div>
+<div class="checks">
+<label><input type="checkbox"> I understand that the sign-on bonus is fictional.</label>
+<label><input type="checkbox"> I have checked whether the blood drive actually exists.</label>
+<label><input type="checkbox"> I will not send money, blood, or personal information to a stranger.</label>
+</div>
+<button class="submit" type="submit">Join, Join Us Now!</button>
+</form>
+<div id="success" role="status">
+<h3>The Castle Has Noted Your Application</h3>
+<p>Nothing was submitted or collected. You have successfully avoided the scam.</p>
+</div>
+</section>
+
+<section class="section">
+<h2>Questions? Don’t Ask!</h2>
+<p class="phone">0-800-668-7226</p>
+<p style="text-align:center;color:#aaa1aa">This number is presented as part of the parody and should not be called.</p>
+</section>
+</main>
+
+<footer class="footer">
+<p>Count Chocula’s Coffin &amp; Cremetorium Castle is a fictional educational parody.</p>
+<p><a href="index.html">Visit Pharaoh Phil’s page</a> · <a href="#top">Return to the castle gates</a></p>
+</footer>
+</div>
+<script>
+document.getElementById('castle-form').addEventListener('submit',function(event){
+event.preventDefault();
+this.hidden=true;
+var success=document.getElementById('success');
+success.style.display='block';
+success.setAttribute('tabindex','-1');
+success.focus();
+});
+</script>
+</body>
+</html>
